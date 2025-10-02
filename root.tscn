@@ -1,0 +1,87 @@
+[gd_scene load_steps=10 format=3 uid="uid://w75o135cft4l"]
+
+[ext_resource type="Texture2D" uid="uid://ce5851wycilwk" path="res://resources/download.webp" id="1_pq8q7"]
+[ext_resource type="Texture2D" uid="uid://ckkfx0etcrst6" path="res://resources/dices/dice1.jpeg" id="2_bf3um"]
+[ext_resource type="Script" uid="uid://dtttce44kipht" path="res://dices.gd" id="2_huihk"]
+[ext_resource type="Script" uid="uid://bnqq2lu8sl3u2" path="res://dice_1.gd" id="3_huihk"]
+[ext_resource type="Texture2D" uid="uid://grwlebe8d61o" path="res://resources/dices/dice2.jpeg" id="4_tw3kd"]
+[ext_resource type="Texture2D" uid="uid://hnsxd11rh1px" path="res://resources/dices/dice3.jpeg" id="5_gd4vy"]
+[ext_resource type="Texture2D" uid="uid://b81nnu52go8ap" path="res://resources/dices/dice4.jpeg" id="6_qw60f"]
+[ext_resource type="Texture2D" uid="uid://ys2komyfnhls" path="res://resources/dices/dice5.jpeg" id="7_eji0w"]
+[ext_resource type="Texture2D" uid="uid://d2sya5ewpj64y" path="res://resources/dices/dice6.jpeg" id="8_qwhpj"]
+
+[node name="Root" type="Node2D"]
+
+[node name="Background" type="Node2D" parent="."]
+modulate = Color(0.9843137, 1, 0, 1)
+scale = Vector2(100, 100)
+
+[node name="Sprite2D" type="Sprite2D" parent="Background"]
+position = Vector2(5.780008, 3.2287514)
+scale = Vector2(0.03972503, 0.033208743)
+texture = ExtResource("1_pq8q7")
+
+[node name="Split" type="ColorRect" parent="Background/Sprite2D"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -178.47708
+offset_top = -6.587167
+offset_right = -63.435883
+offset_bottom = -198.74283
+color = Color(0, 0, 0, 1)
+
+[node name="Dices" type="Node2D" parent="."]
+script = ExtResource("2_huihk")
+
+[node name="Dice1" type="Sprite2D" parent="Dices"]
+position = Vector2(133, 439)
+texture = ExtResource("2_bf3um")
+script = ExtResource("3_huihk")
+dice_textures = Array[Texture2D]([ExtResource("2_bf3um"), ExtResource("4_tw3kd"), ExtResource("5_gd4vy"), ExtResource("6_qw60f"), ExtResource("7_eji0w"), ExtResource("8_qwhpj")])
+
+[node name="Dice2" type="Sprite2D" parent="Dices"]
+position = Vector2(327, 448)
+texture = ExtResource("2_bf3um")
+script = ExtResource("3_huihk")
+dice_textures = Array[Texture2D]([ExtResource("2_bf3um"), ExtResource("4_tw3kd"), ExtResource("5_gd4vy"), ExtResource("6_qw60f"), ExtResource("7_eji0w"), ExtResource("8_qwhpj")])
+
+[node name="Dice3" type="Sprite2D" parent="Dices"]
+position = Vector2(516, 446)
+texture = ExtResource("2_bf3um")
+script = ExtResource("3_huihk")
+dice_textures = Array[Texture2D]([ExtResource("2_bf3um"), ExtResource("4_tw3kd"), ExtResource("5_gd4vy"), ExtResource("6_qw60f"), ExtResource("7_eji0w"), ExtResource("8_qwhpj")])
+
+[node name="Dice4" type="Sprite2D" parent="Dices"]
+position = Vector2(690, 433)
+texture = ExtResource("2_bf3um")
+script = ExtResource("3_huihk")
+dice_textures = Array[Texture2D]([ExtResource("2_bf3um"), ExtResource("4_tw3kd"), ExtResource("5_gd4vy"), ExtResource("6_qw60f"), ExtResource("7_eji0w"), ExtResource("8_qwhpj")])
+
+[node name="Dice5" type="Sprite2D" parent="Dices"]
+position = Vector2(872, 427)
+texture = ExtResource("2_bf3um")
+script = ExtResource("3_huihk")
+dice_textures = Array[Texture2D]([ExtResource("2_bf3um"), ExtResource("4_tw3kd"), ExtResource("5_gd4vy"), ExtResource("6_qw60f"), ExtResource("7_eji0w"), ExtResource("8_qwhpj")])
+
+[node name="Dice6" type="Sprite2D" parent="Dices"]
+position = Vector2(1052, 409)
+texture = ExtResource("2_bf3um")
+script = ExtResource("3_huihk")
+dice_textures = Array[Texture2D]([ExtResource("2_bf3um"), ExtResource("4_tw3kd"), ExtResource("5_gd4vy"), ExtResource("6_qw60f"), ExtResource("7_eji0w"), ExtResource("8_qwhpj")])
+
+[node name="score" type="Label" parent="Dices"]
+offset_left = 562.0
+offset_top = 505.0
+offset_right = 836.0
+offset_bottom = 642.0
+theme_override_font_sizes/font_size = 100
+text = "0"
+
+[node name="total" type="Label" parent="Dices"]
+offset_left = 888.0
+offset_top = 502.0
+offset_right = 1156.0
+offset_bottom = 639.0
+theme_override_font_sizes/font_size = 100
+text = "0"
